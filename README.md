@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Rishabh Soni
 
-<!--
-**rishabhsoni-git/rishabhsoni-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- B.Tech Student 
+- Interested in Programming and Software Development 
+- Currently learning C, C++, Data Structures and GitHub
 
-Here are some ideas to get you started:
+## Skills
+- C Programming
+- OPPs C++ 
+- Basic Data Structures 
+- Git & GitHub (Learning)
+- Linux (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Building projects
+- Improving coding skills
+- Learning embedded programming
+- Open source basics
+
+## Goals for 2026
+- Learn DSA
+- Create real-world projects
+  
