@@ -3,23 +3,22 @@
 ## About Me
 - B.Tech Student 
 - Interested in Programming and Software Development 
-- Currently learning C, C++, Data Structures and GitHub
+- Currently learning Python, Security and Data Science basics
 
 ## Skills
-- C & C++ Programming
-- DSA with C++ 
+- C & C++ Developer
+- DSA
 - Git & GitHub
 - DBMS (Learning)
-- Linux (Learning)
+- Linux shell scripting(Learning)
 
 ## Current Focus
 - Cyber Security
 - GATE Preparation
 - Building projects
 - Improving coding skills
-- Learning DSA
 
 ## Goals for 2026
-- Learn DSA & Cyber Basics
+- Explore New technologies like AI-agents.
 - Create real-world projects
   
